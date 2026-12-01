@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "HolidayCheck Adventskalender",
+    "url": "https://www.holidaycheck.de/adventskalender",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Urlaubsguru Adventskalender",
+    "url": "https://www.urlaubsguru.de/info/adventskalender/",
+    "frequency": "täglich"
+  }
+]
