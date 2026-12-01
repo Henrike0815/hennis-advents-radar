@@ -8,5 +8,191 @@
     "name": "Urlaubsguru Adventskalender",
     "url": "https://www.urlaubsguru.de/info/adventskalender/",
     "frequency": "täglich"
+  },
+  {
+    "name": "Müller Adventskalender",
+    "url": "https://www.mueller.de/aktuelles/gewinnspiele/spielwaren-adventskalender/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Thomas Philipps Adventskalender",
+    "url": "https://www.thomas-philipps.de/Adventskalender-2026",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Woolworth Adventskalender",
+    "url": "https://woolworth.de/aktionen/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Computer Bild Adventskalender",
+    "url": "https://www.computerbild.de/adventskalender/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "netzwelt Adventskalender",
+    "url": "https://www.netzwelt.de/adventskalender-2026.html",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "PC-WELT Adventskalender",
+    "url": "https://www.pcwelt.de/xmas",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "t3n Adventskalender",
+    "url": "https://t3n.de/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "GameStar Adventskalender",
+    "url": "https://www.gamestar.de/kalender/xmas2026,18/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "inside digital Adventskalender",
+    "url": "https://www.inside-digital.de/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Mindfactory Adventskalender",
+    "url": "https://www.mindfactory.de/Highlights/Adventskalender2026",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "HÖRZU Adventskalender",
+    "url": "https://www.funke.fun/gewinnspiele/hoerzu/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "TV Movie Adventskalender",
+    "url": "https://www.tvmovie.de/der-grosse-tvmovie-adventskalender-154093",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "a&o Hotels Adventskalender",
+    "url": "https://www.aohostels.com/de/xmas/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "A-ROSA Adventskalender",
+    "url": "https://arosahotels.de/gewinnspiele/adventskalender.html",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "TEEKANNE Adventskalender",
+    "url": "https://www.teekanne.de/de-de/adventskalender/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "BRIGITTE Adventskalender",
+    "url": "https://www.brigitte.de/gewinnspiele/brigitte-adventskalender-11205820.html",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "GALA Adventskalender",
+    "url": "https://www.gala.de/lifestyle/adventskalender-21476804.html",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "GLAMOUR Adventskalender",
+    "url": "https://www.glamour.de/artikel/glamour-adventskalender-2026",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "VOGUE Adventskalender",
+    "url": "https://www.vogue.de/artikel/adventskalender-2026",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "BAUHAUS Adventskalender",
+    "url": "https://www.bauhaus.info/ad/online-adventskalender-2026",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Festool Adventskalender",
+    "url": "https://www.festool.de/kampagnen/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "GARDENA Adventskalender",
+    "url": "https://www.gardena.com/de/c/aktionen/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "SCHÖNER WOHNEN Adventskalender",
+    "url": "https://www.schoener-wohnen.de/gewinnspiele/weihnachtsspecial/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "BIKE Adventskalender",
+    "url": "https://www.bike-magazin.de/adventskalender/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "OUTDOOR Adventskalender",
+    "url": "https://www.outdoor-magazin.com/outdoor-szene/adventskalender-gewinnspiel/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Women’s Health Adventskalender",
+    "url": "https://www.womenshealth.de/deals/adventskalender-fuer-uns-frauen/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "INTERSPORT Adventskalender",
+    "url": "https://www.intersport.de/d/kampagne/adventskalender",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "HiPP Adventskalender",
+    "url": "https://www.hipp.de/beikost/aktuelles/hipp-adventskalender/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "TOGGO Adventskalender",
+    "url": "https://www.toggo.de/toggo-adventskalender-pty508",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "ELTERN Adventskalender",
+    "url": "https://www.eltern.de/familie-urlaub/gewinnspiele/adventsgewinnspiel-14038050.html",
+    "frequency": "täglich",
+    "source": "DealDoktor"
+  },
+  {
+    "name": "Das Futterhaus Adventskalender",
+    "url": "https://www.futterhaus.de/gewinnspiele/online-adventskalender/",
+    "frequency": "täglich",
+    "source": "DealDoktor"
   }
 ]
