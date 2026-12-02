@@ -194,5 +194,30 @@
     "url": "https://www.futterhaus.de/gewinnspiele/online-adventskalender/",
     "frequency": "täglich",
     "source": "DealDoktor"
+  },
+  {
+    "name": "Sinalco Adventskalender",
+    "url": "https://sinalco-advent.de/",
+    "frequency": "täglich"
+  },
+  {
+    "name": "UNICUM Adventskalender",
+    "url": "https://www.unicum.de/adventskalender-2026",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Suppligator Adventskalender",
+    "url": "https://suppligator.de/news/suppligator-adventskalender-2026/",
+    "frequency": "täglich"
+  },
+  {
+    "name": "ScanHaus Marlow Adventskalender",
+    "url": "https://www.scanhaus.de/aktuelles/news/adventskalender-gewinnspiel-2026",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Aller-Zeitung Adventskalender",
+    "url": "https://www.waz-online.de/az-kalender",
+    "frequency": "täglich"
   }
 ]
