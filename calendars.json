@@ -219,5 +219,15 @@
     "name": "Aller-Zeitung Adventskalender",
     "url": "https://www.waz-online.de/az-kalender",
     "frequency": "täglich"
+  },
+  {
+    "name": "Ahoi Leipzig Adventskalender",
+    "url": "https://ahoi-leipzig.de/advent/",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Handyhase / DealDoktor / kostenlos.de Adventskalender (Trimexa)",
+    "url": "https://www.handyhase.de/gewinnspiele/adventskalender-gewinnspiel-2026/",
+    "frequency": "täglich"
   }
 ]
