@@ -249,5 +249,15 @@
     "name": "concerti Adventskalender",
     "url": "https://www.concerti.de/adventskalender/klingender-adventskalender-2026/",
     "frequency": "täglich"
+  },
+  {
+    "name": "Der Gartencoach Adventskalender",
+    "url": "https://dergartencoach.com/pages/adventskalender-gewinnspiel",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Deutsche Stiftung Denkmalschutz Adventskalender",
+    "url": "https://www.denkmalschutz.de/aktuelles/adventskalender-2026.html",
+    "frequency": "täglich"
   }
 ]
