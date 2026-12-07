@@ -259,5 +259,10 @@
     "name": "Deutsche Stiftung Denkmalschutz Adventskalender",
     "url": "https://www.denkmalschutz.de/aktuelles/adventskalender-2026.html",
     "frequency": "täglich"
+  },
+  {
+    "name": "MoreCore Adventskalender",
+    "url": "https://www.morecore.de/adventskalender",
+    "frequency": "täglich"
   }
 ]
