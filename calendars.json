@@ -264,5 +264,10 @@
     "name": "MoreCore Adventskalender",
     "url": "https://www.morecore.de/adventskalender",
     "frequency": "täglich"
+  },
+  {
+    "name": "Ostfriesland Adventskalender",
+    "url": "https://adventskalender.ostfriesland.travel/",
+    "frequency": "täglich"
   }
 ]
