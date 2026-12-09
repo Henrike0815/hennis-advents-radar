@@ -269,5 +269,20 @@
     "name": "Ostfriesland Adventskalender",
     "url": "https://adventskalender.ostfriesland.travel/",
     "frequency": "täglich"
+  },
+  {
+    "name": "LEONARDO Adventskalender 📧 Newsletter",
+    "url": "https://www.leonardo.de/pages/adventskalender",
+    "frequency": "wöchentlich"
+  },
+  {
+    "name": "TiCAA Adventskalender 📧 Newsletter",
+    "url": "https://www.ticaa.de/pages/ticaa-adventskalender-2026",
+    "frequency": "einmalig"
+  },
+  {
+    "name": "Paulmann Adventskalender 📧 Newsletter",
+    "url": "https://de.paulmann.com/",
+    "frequency": "täglich"
   }
 ]
