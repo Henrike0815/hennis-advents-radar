@@ -284,5 +284,25 @@
     "name": "Paulmann Adventskalender 📧 Newsletter",
     "url": "https://de.paulmann.com/",
     "frequency": "täglich"
+  },
+  {
+    "name": "NESCAFÉ Adventskalender 📧 Newsletter",
+    "url": "https://www.nescafe.com/de/unsere-aktionen/adventskalender",
+    "frequency": "täglich"
+  },
+  {
+    "name": "asmodee Adventskalender 📧 Newsletter",
+    "url": "https://www.asmodee.de/adventskalender-2026",
+    "frequency": "täglich"
+  },
+  {
+    "name": "plugged Adventskalender",
+    "url": "https://plugged.de/adventskalender/",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Paracelsus Adventskalender",
+    "url": "https://www.paracelsus.de/adventskalender",
+    "frequency": "täglich"
   }
 ]
