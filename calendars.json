@@ -304,5 +304,15 @@
     "name": "Paracelsus Adventskalender",
     "url": "https://www.paracelsus.de/adventskalender",
     "frequency": "täglich"
+  },
+  {
+    "name": "Jack Wolfskin Adventskalender 📧 Newsletter",
+    "url": "https://www.jack-wolfskin.com/de-de/pages/adventskalender",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Spielplatz.de Adventskalender",
+    "url": "https://spielplatz.de/adventskalender",
+    "frequency": "täglich"
   }
 ]
