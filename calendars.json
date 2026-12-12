@@ -314,5 +314,15 @@
     "name": "Spielplatz.de Adventskalender",
     "url": "https://spielplatz.de/adventskalender",
     "frequency": "täglich"
+  },
+  {
+    "name": "nicko cruises Adventskalender 📧 Newsletter",
+    "url": "https://www.nicko-cruises.de/adventskalender",
+    "frequency": "täglich"
+  },
+  {
+    "name": "Falstaff Adventskalender",
+    "url": "https://www.falstaff.com/de/news/falstaff-adventkalender-2026-heutige-tuerchen",
+    "frequency": "täglich"
   }
 ]
