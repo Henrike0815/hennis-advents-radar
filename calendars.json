@@ -324,5 +324,15 @@
     "name": "Falstaff Adventskalender",
     "url": "https://www.falstaff.com/de/news/falstaff-adventkalender-2026-heutige-tuerchen",
     "frequency": "täglich"
+  },
+  {
+    "name": "MOA Berlin Adventskalender 📧 Newsletter",
+    "url": "https://moa.de/xmas/",
+    "frequency": "einmalig"
+  },
+  {
+    "name": "Hoffmann Germany Adventskalender 📧 Newsletter",
+    "url": "https://hoffmann-germany.de/pages/adventskalender-2026",
+    "frequency": "einmalig"
   }
 ]
